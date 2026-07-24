@@ -2,7 +2,7 @@
 
 An end-to-end Azure pipeline that collects twice-daily smartphone pricing data from four UK retailers (Argos, Currys, John Lewis, Laptops Direct) for cross-retailer price dispersion analysis and ML forecasting.
 
-Developed as a BSc Business dissertation at the University of East Anglia, 2025–2026.
+Developed as a BSc Business Analytics dissertation at the University of East Anglia, 2025–2026.
 
 ## Architecture
 
@@ -76,4 +76,4 @@ Over a 6.5-week observation window with twice-daily scrapes:
 
 ## Author
 
-Sean Dwyer — BSc Business Management, University of East Anglia (2026)
+Sean Dwyer — BSc Business Analytics, University of East Anglia (2026)
