@@ -5,7 +5,7 @@ An end-to-end Azure pipeline that collects twice-daily smartphone pricing data f
 Developed as a BSc Business Analytics dissertation at the University of East Anglia, 2025–2026.
 
 ## Architecture
-
+```
 Retailer sites → Selenium scrapers / Mobile API → CSV files
 ↓
 Azure Blob Storage (raw-data container)
@@ -15,8 +15,9 @@ Azure Data Factory ETL pipeline
 Azure Blob Storage (clean_data container)
 ↓
 Prophet forecasting + XGBoost feature importance + descriptive analysis
-
+```
 ## Repository structure
+```
 ├── scrapers/                       # Per-retailer data collection
 │   ├── argos_scraper.py            # Selenium, listing page pagination
 │   ├── currys_scraper.py           # Selenium, listing page pagination
@@ -32,7 +33,7 @@ Prophet forecasting + XGBoost feature importance + descriptive analysis
 ├── requirements.txt                # Python dependencies
 ├── .env.example                    # Template for environment variables
 └── README.md
-
+```
 ## Setup
 
 1. Clone the repository.
